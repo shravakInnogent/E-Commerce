@@ -87,7 +87,7 @@ function Orders() {
                                         onClick={() => handleCancelOrder(order.id)}
                                         disabled={cancelling === order.id}
                                     >
-                                        {cancelling === order.id ? 'Cancelling...' : 'Cancel Order'}
+                                    {cancelling === order.id ? 'Cancelling...' : 'Cancel Order'}
                                     </button>
                                 )}
                             </div>

@@ -25,10 +25,16 @@
 .order-header {
   display: flex;
   justify-content: space-between;
-  align-items: start;
+  align-items: flex-start;
   margin-bottom: 20px;
   padding-bottom: 15px;
   border-bottom: 2px solid #f0f0f0;
+}
+
+.order-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
 .order-header h3 {
@@ -130,6 +136,28 @@
   font-size: 12px;
   color: #28a745;
   margin-top: 5px;
+}
+.cancel-order-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-transform: uppercase;
+  min-width: 100px;
+}
+
+.cancel-order-btn:hover {
+  background-color: #c82333;
+}
+
+.cancel-order-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
 }
 
 .no-orders {
